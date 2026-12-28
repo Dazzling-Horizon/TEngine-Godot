@@ -2,7 +2,7 @@
 
 2026-12-28 · Windows x64 · Godot 4.7.2 .NET · C# · 发布候选版本 0.4.0-rc1
 
-**交付范围**　TEngine-Godot 是本地 C# 客户端工程。Yooasset-Godot 是可以单独使用的私有仓库，已同步 [dfef4a3](https://github.com/Dazzling-Horizon/Yooasset-Godot/tree/dfef4a3a51e75e1a9e8f1820953f4fed6c2f6ef5) 的运行库。完整构建会统一文本换行符后逐文件核对两个目录的 SHA-256。没有公开仓库、分发密钥或签发商业发行版。
+**交付范围**　TEngine-Godot 是 C# 客户端工程。[Yooasset-Godot](https://github.com/Dazzling-Horizon/Yooasset-Godot) 可单独使用。本轮同步了 [dfef4a3](https://github.com/Dazzling-Horizon/Yooasset-Godot/tree/dfef4a3a51e75e1a9e8f1820953f4fed6c2f6ef5) 的运行库。完整构建会统一文本换行符后逐文件核对两个目录的 SHA-256。两个仓库均以 MIT 许可开放自有代码。生产私钥及正式发行版不包含在源码中。
 
 ## 功能与验证入口
 
@@ -38,7 +38,7 @@
 - **LeanCLR**　[实验构建](../Tools/LeanClr/README.md) 使用固定 SDK 和单线程加载。SDK 发布检查仍标记 experimental-pending。SDK 不支持运行中的 VM 卸载或原地替换程序集。官方 .NET 的插件通道只覆盖采集规则接口，LeanCLR 的更新在进程启动前执行。
 - **平台**　只验证 Windows x64。当前主机只有 Windows 模板，未装 .NET 移动工作负载，Android 无可用测试设备。iOS 导出需要 [macOS 和 Xcode](https://docs.godotengine.org/en/stable/tutorials/export/exporting_for_ios.html)。[官方 .NET 的 Web 导出限制](https://docs.godotengine.org/en/stable/tutorials/scripting/c_sharp/index.html) 仍需另选可验证的发布链。
 - **线上验证**　需在目标产品的实际资源规模、弱网、代理、磁盘紧张、多次升级和崩溃条件下长时间测试，记录启动、峰值内存、帧时间和回退耗时。当前未建立生产 CDN、灰度、告警和证书轮换的运维证据。
-- **发行**　ZIP 提供摘要校验，未做 Windows 发行者签名。未为两个项目选择开源许可。发布前需要确认项目权属、上游授权及通知、产品隐私需求和商店政策。NuGet 扫描只覆盖可识别依赖，无法替代源代码审计。
+- **发行**　ZIP 提供摘要校验，未做 Windows 发行者签名。自有代码采用 [MIT 许可](../LICENSE)，第三方声明随项目保留。发布前需要确认项目权属、上游授权及通知、产品隐私需求和商店政策。NuGet 扫描只覆盖可识别依赖，无法替代源代码审计。
 
 ## 重复验收
 

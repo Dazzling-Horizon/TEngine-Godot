@@ -1,6 +1,6 @@
 # Yooasset-Godot 接入和更新验证
 
-[Unity 原框架的包描述](https://github.com/Alex-Rachel/TEngine/blob/656daac76a44c5a9f78059f4d14fb27dc50b1316/UnityProject/Packages/YooAsset/package.json) 标明 YooAsset 2.3.17。[资源模块](https://github.com/Alex-Rachel/TEngine/blob/656daac76a44c5a9f78059f4d14fb27dc50b1316/UnityProject/Assets/TEngine/Runtime/Module/ResourceModule/ResourceModule.cs) 调用该组件处理版本、清单和下载。当前工程采用独立实现 [Dazzling-Horizon/Yooasset-Godot](https://github.com/Dazzling-Horizon/Yooasset-Godot) 的 当前验收版本，源码已复制进 [addons/yooasset](../GodotProject/addons/yooasset)。复制目录即可随工程构建，无需连接私有仓库。升级时用独立仓库的同名目录整体同步。
+[Unity 原框架的包描述](https://github.com/Alex-Rachel/TEngine/blob/656daac76a44c5a9f78059f4d14fb27dc50b1316/UnityProject/Packages/YooAsset/package.json) 标明 YooAsset 2.3.17。[资源模块](https://github.com/Alex-Rachel/TEngine/blob/656daac76a44c5a9f78059f4d14fb27dc50b1316/UnityProject/Assets/TEngine/Runtime/Module/ResourceModule/ResourceModule.cs) 调用该组件处理版本、清单和下载。当前工程采用独立实现 [Dazzling-Horizon/Yooasset-Godot](https://github.com/Dazzling-Horizon/Yooasset-Godot) 的[本次验收版本](https://github.com/Dazzling-Horizon/Yooasset-Godot/tree/dfef4a3a51e75e1a9e8f1820953f4fed6c2f6ef5)，源码已复制进 [addons/yooasset](../GodotProject/addons/yooasset)。运行示例无需另外下载资源库。使用 YooPack 和完整联调脚本时，请按下文克隆独立仓库。升级时用独立仓库的同名目录整体同步。
 
 | 操作 | 入口与范围 |
 | --- | --- |
