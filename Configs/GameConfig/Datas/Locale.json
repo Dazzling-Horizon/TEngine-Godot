@@ -1,0 +1,32 @@
+[
+  {
+    "code": "zh",
+    "font": "res://Game/UI/DisplayFont.tres",
+    "icon": "res://Game/UI/ChineseBadge.tres",
+    "entries": [
+      {
+        "key": "language.name",
+        "text": "简体中文"
+      },
+      {
+        "key": "resource.version",
+        "text": "资源版本"
+      }
+    ]
+  },
+  {
+    "code": "en",
+    "font": "res://Game/UI/LatinFont.tres",
+    "icon": "res://Game/UI/EnglishBadge.tres",
+    "entries": [
+      {
+        "key": "language.name",
+        "text": "English"
+      },
+      {
+        "key": "resource.version",
+        "text": "Package version"
+      }
+    ]
+  }
+]

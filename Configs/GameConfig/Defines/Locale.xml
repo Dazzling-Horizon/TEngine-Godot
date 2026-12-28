@@ -1,0 +1,13 @@
+<module name="">
+    <bean name="Translation" comment="多语言词条">
+        <var name="key" type="string"/>
+        <var name="text" type="string"/>
+    </bean>
+    <bean name="Locale" comment="语言资源">
+        <var name="code" type="string"/>
+        <var name="font" type="string"/>
+        <var name="icon" type="string"/>
+        <var name="entries" type="list,Translation"/>
+    </bean>
+    <table name="TbLocale" value="Locale" index="code" input="*@Locale.json" comment="界面语言"/>
+</module>

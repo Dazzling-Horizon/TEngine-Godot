@@ -1,0 +1,6 @@
+*.xlsx binary
+*.cs text eol=lf
+*.uid text eol=lf
+*.bytes binary
+*.bat text eol=crlf
+GodotProject/Game/Config/Generated/*.cs text eol=lf

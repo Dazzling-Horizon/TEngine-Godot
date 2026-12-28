@@ -1,0 +1,15 @@
+<Project Sdk="Godot.NET.Sdk/4.7.2">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <EnableDynamicLoading>true</EnableDynamicLoading>
+    <Nullable>enable</Nullable>
+    <!-- The official Luban ByteBuf implementation uses pointer operations. -->
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <PropertyGroup Condition="Exists('Game/Updates/rules.json') and '$(OS)' == 'Windows_NT'">
+    <DefineConstants>$(DefineConstants);TENGINE_MANAGED_RULES</DefineConstants>
+  </PropertyGroup>
+  <ItemGroup Condition="Exists('Game/Updates/rules.json') and '$(OS)' == 'Windows_NT'">
+    <EmbeddedResource Include="Game/Updates/rules.json" LogicalName="TEngine.RulesPolicy" />
+  </ItemGroup>
+</Project>

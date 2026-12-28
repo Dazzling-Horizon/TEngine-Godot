@@ -1,0 +1,52 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Font" path="res://Game/UI/DisplayFont.tres" id="1_font"]
+
+[ext_resource type="Script" path="res://Game/GameEntry.cs" id="2_script"]
+
+[node name="GameEntry" type="Node"]
+script = ExtResource("2_script")
+
+[node name="World" type="Node" parent="."]
+
+[node name="Launch" type="CanvasLayer" parent="."]
+layer = 40
+
+[node name="Backdrop" type="ColorRect" parent="Launch"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.035294, 0.078431, 0.133333, 1)
+
+[node name="Status" type="Label" parent="Launch"]
+offset_left = 80.0
+offset_top = 250.0
+offset_right = 1200.0
+offset_bottom = 410.0
+theme_override_fonts/font = ExtResource("1_font")
+theme_override_font_sizes/font_size = 24
+text = "TEngine  /  启动中"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+
+[node name="Retry" type="Button" parent="Launch"]
+visible = false
+offset_left = 444.0
+offset_top = 438.0
+offset_right = 628.0
+offset_bottom = 490.0
+theme_override_fonts/font = ExtResource("1_font")
+text = "重试"
+
+[node name="Exit" type="Button" parent="Launch"]
+visible = false
+offset_left = 652.0
+offset_top = 438.0
+offset_right = 836.0
+offset_bottom = 490.0
+theme_override_fonts/font = ExtResource("1_font")
+text = "退出"
